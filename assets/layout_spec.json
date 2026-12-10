@@ -1,0 +1,120 @@
+{
+  "source_image": "D:\\Works\\Gemini_Generated_Image_6ddco36ddco36ddc.jpeg",
+  "source_size_px": [
+    2720,
+    1530
+  ],
+  "board": {
+    "width_mm": 60.0,
+    "height_mm": 90.0,
+    "corner_radius_mm": 3.0,
+    "bleed_mm": 0.5,
+    "origin": [
+      0.0,
+      0.0
+    ]
+  },
+  "holes": [
+    {
+      "id": "TL",
+      "x_mm": -24.0,
+      "y_mm": 39.0,
+      "drill_mm": 3.0,
+      "pad_mm": 5.0
+    },
+    {
+      "id": "TR",
+      "x_mm": 24.0,
+      "y_mm": 39.0,
+      "drill_mm": 3.0,
+      "pad_mm": 5.0
+    },
+    {
+      "id": "BL",
+      "x_mm": -24.0,
+      "y_mm": -39.0,
+      "drill_mm": 3.0,
+      "pad_mm": 5.0
+    },
+    {
+      "id": "BR",
+      "x_mm": 24.0,
+      "y_mm": -39.0,
+      "drill_mm": 3.0,
+      "pad_mm": 5.0
+    }
+  ],
+  "front": {
+    "ring_centers_src_px": {
+      "TL": [
+        56.65,
+        56.65
+      ],
+      "TR": [
+        832.45,
+        55.55
+      ],
+      "BL": [
+        57.75,
+        1193.35
+      ],
+      "BR": [
+        832.45,
+        1193.35
+      ]
+    },
+    "max_alignment_error_mm": 0.0,
+    "canvas_px": [
+      1441,
+      2150
+    ],
+    "canvas_mm": [
+      61.0,
+      91.0
+    ],
+    "dpi": 600,
+    "bg_sample_bgr": [
+      80,
+      30,
+      57
+    ]
+  },
+  "back": {
+    "ring_centers_src_px": {
+      "TL": [
+        57.75,
+        56.65
+      ],
+      "TR": [
+        832.45,
+        56.65
+      ],
+      "BL": [
+        57.75,
+        1193.35
+      ],
+      "BR": [
+        832.45,
+        1193.35
+      ]
+    },
+    "max_alignment_error_mm": 0.0,
+    "canvas_px": [
+      1441,
+      2150
+    ],
+    "canvas_mm": [
+      61.0,
+      91.0
+    ],
+    "dpi": 600,
+    "bg_sample_bgr": [
+      79,
+      31,
+      58
+    ]
+  },
+  "notes": {
+    "lceda_bottom_silkscreen_mirror": "在立创EDA专业版中，底层(Bottom)丝印/彩印在编辑区从顶面透视查看时为水平镜像，在3D视图背面查看时为正向可读。使用官方API或导入图片到底层时，默认传入正向图 back_600dpi.png 并在3D视图核验；若底层工具链不自动镜像，则改用 back_600dpi_mirror.png。"
+  }
+}

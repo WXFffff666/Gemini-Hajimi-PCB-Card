@@ -1,0 +1,127 @@
+{
+  "name": "Gemini_Hajimi_Card_v1_1796911923",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-10 22:12:03",
+  "updated_at": "2026-12-10 22:12:03",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "Gemini Hajimi Starlight Edition 60x90mm PCB Art Card (Color Silkscreen)",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "e7f1f197d2f2c6a3",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "94dd808b031d6c28": {
+        "uuid": "94dd808b031d6c28",
+        "title": "Board1",
+        "zIndex": 1
+      },
+      "94cfa2c2c669088a": {
+        "uuid": "94cfa2c2c669088a",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "ede853768908f670": {
+        "uuid": "ede853768908f670",
+        "name": "Schematic1",
+        "board": "94dd808b031d6c28",
+        "source": "",
+        "version": "1796911931280",
+        "updateTime": 1796911931280
+      },
+      "9cf5421d21b93e45": {
+        "uuid": "9cf5421d21b93e45",
+        "name": "Schematic1",
+        "board": "94cfa2c2c669088a",
+        "source": "",
+        "version": "1796911930609",
+        "updateTime": 1796911930609
+      }
+    },
+    "sheets": {
+      "e0195e07e204723e": {
+        "uuid": "e0195e07e204723e",
+        "title": "P1",
+        "schematic_uuid": "9cf5421d21b93e45",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796911930609",
+        "updateTime": 1796911930609
+      },
+      "caf003bf0b72feee": {
+        "uuid": "caf003bf0b72feee",
+        "title": "P1",
+        "schematic_uuid": "ede853768908f670",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796911931280",
+        "updateTime": 1796911931280
+      }
+    },
+    "pcbs": {
+      "130ec35bbca6e1f0": {
+        "uuid": "130ec35bbca6e1f0",
+        "title": "PCB1",
+        "board": "94dd808b031d6c28",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796912032557",
+        "updateTime": 1796912032557
+      },
+      "742b691714e816fc": {
+        "uuid": "742b691714e816fc",
+        "title": "PCB1",
+        "board": "94cfa2c2c669088a",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796911927977",
+        "updateTime": 1796911927977
+      }
+    },
+    "panels": {
+      "06c68107435cefc9": {
+        "uuid": "06c68107435cefc9",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "e7f1f197d2f2c6a3",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
