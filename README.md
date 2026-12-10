@@ -17,6 +17,9 @@
 
 ```text
 Gemini-Hajimi-PCB-Card/
+├── exports/                               # 【一键复用/直接下单】已导出的 Gerber 制版压缩包
+│   ├── Gerber_PlanB_Purple_HASL_Mono.zip  # 方案 B Gerber（本月普通免费券+无铅喷锡直接上传）
+│   └── Gerber_PlanA_ColorSilkscreen.zip   # 方案 A 彩色丝印 Gerber（下月彩印券直接上传）
 ├── assets/
 │   ├── card_preview.jpeg                  # 原图参考
 │   ├── board_outline.dxf                  # 60×90mm R3.0mm 闭合板框 DXF
